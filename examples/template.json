@@ -1,0 +1,10 @@
+{
+  "name": "weekly_offer",
+  "language": "ar",
+  "category": "MARKETING",
+  "components": [
+    { "type": "BODY", "text": "عرض هذا الأسبوع: {{1}}", "example": { "body_text": [["خصم على المنتجات المختارة"]] } },
+    { "type": "FOOTER", "text": "لإلغاء الاشتراك أرسل إيقاف" },
+    { "type": "BUTTONS", "buttons": [{ "type": "QUICK_REPLY", "text": "إيقاف الرسائل" }] }
+  ]
+}

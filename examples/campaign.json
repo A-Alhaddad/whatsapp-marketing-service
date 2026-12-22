@@ -1,0 +1,16 @@
+{
+  "template": {
+    "name": "weekly_offer",
+    "language": "ar",
+    "components": [
+      { "type": "body", "parameters": [{ "type": "text", "text": "خصم على المنتجات المختارة" }] },
+      { "type": "button", "sub_type": "quick_reply", "index": "0", "parameters": [{ "type": "payload", "payload": "STOP_MARKETING" }] }
+    ]
+  },
+  "recipients": [
+    {
+      "to": "+966500000000",
+      "consent": { "granted": true, "source": "checkout-marketing-checkbox", "at": "2026-01-01T00:00:00Z" }
+    }
+  ]
+}

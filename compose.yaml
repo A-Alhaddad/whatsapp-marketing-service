@@ -1,0 +1,16 @@
+services:
+  whatsapp-marketing:
+    build: .
+    init: true
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      HOST: 0.0.0.0
+      DATA_DIR: /app/data
+    ports:
+      - "127.0.0.1:3190:3190"
+    volumes:
+      - whatsapp-data:/app/data
+    stop_grace_period: 30s
+volumes:
+  whatsapp-data:

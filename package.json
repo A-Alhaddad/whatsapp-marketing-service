@@ -1,0 +1,14 @@
+{
+  "name": "whatsapp-marketing-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone WhatsApp Cloud API marketing service with durable campaigns and delivery receipts",
+  "type": "module",
+  "engines": { "node": ">=20.19" },
+  "scripts": {
+    "start": "node --env-file=.env src/main.mjs",
+    "test": "node --test",
+    "check": "node --check src/main.mjs && node --check src/server.mjs && node --check src/service.mjs",
+    "setup": "node scripts/setup.mjs"
+  }
+}
